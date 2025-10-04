@@ -1,0 +1,7 @@
+{
+  "name": "Sales Conference 2025",
+  "description": "An enterprise-grade web application for an Indian company's Sales Conference, featuring registration, an interactive agenda, an AI-powered FAQ chatbot, and a creative poster generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
